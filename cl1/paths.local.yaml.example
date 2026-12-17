@@ -1,0 +1,6 @@
+# Copy this file to paths.local.yaml (gitignored, never published) and
+# fill in the real path for this machine. s01_extract.py reads it at run
+# time to discover the .h5 recordings. No other stage reads it, so this
+# file affects s01 only.
+
+h5_root: /path/to/cl-pong/recordings

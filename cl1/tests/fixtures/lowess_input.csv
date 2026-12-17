@@ -1,0 +1,54 @@
+# Three versioned LOWESS-smoothing input cases (case_id, x, y):
+#  - real_channel62_REST_20260414: a log10(IEI_ms) histogram of recorded
+#    spikes (bin_width_log10=0.1, cl1.s04_neural._log_histogram), channel
+#    62 (design.yaml neural.channels.measuring_ids, the channel a
+#    range(59) would drop), REST phase, session
+#    2026-04-14_11-01-47.365+00-00, from cl1/output/events.parquet
+#    (58699 spikes).
+#  - edge_loaded: synthetic, n=6 so 4 of 6 positions hit the shifted
+#    (not shrunk) boundary window of _lowess_wls, values loaded
+#    high at both edges, low in the middle.
+#  - flat_repeated_y: synthetic, constant y. WLS regression against a
+#    flat signal must return the flat value everywhere.
+case_id,x,y
+real_channel62_REST_20260414,0.55,66.0
+real_channel62_REST_20260414,0.65,487.0
+real_channel62_REST_20260414,0.75,898.0
+real_channel62_REST_20260414,0.85,1338.0
+real_channel62_REST_20260414,0.95,1673.0
+real_channel62_REST_20260414,1.05,2199.0
+real_channel62_REST_20260414,1.15,2956.0
+real_channel62_REST_20260414,1.25,4984.0
+real_channel62_REST_20260414,1.35,9178.0
+real_channel62_REST_20260414,1.45,11013.0
+real_channel62_REST_20260414,1.55,7533.0
+real_channel62_REST_20260414,1.65,4579.0
+real_channel62_REST_20260414,1.75,2979.0
+real_channel62_REST_20260414,1.85,2437.0
+real_channel62_REST_20260414,1.95,2021.0
+real_channel62_REST_20260414,2.05,1327.0
+real_channel62_REST_20260414,2.15,772.0
+real_channel62_REST_20260414,2.25,604.0
+real_channel62_REST_20260414,2.35,481.0
+real_channel62_REST_20260414,2.45,327.0
+real_channel62_REST_20260414,2.55,264.0
+real_channel62_REST_20260414,2.65,187.0
+real_channel62_REST_20260414,2.75,140.0
+real_channel62_REST_20260414,2.85,138.0
+real_channel62_REST_20260414,2.95,64.0
+real_channel62_REST_20260414,3.05,39.0
+real_channel62_REST_20260414,3.15,11.0
+real_channel62_REST_20260414,3.25,3.0
+edge_loaded,0.0,10.0
+edge_loaded,1.0,3.0
+edge_loaded,2.0,1.0
+edge_loaded,3.0,1.0
+edge_loaded,4.0,4.0
+edge_loaded,5.0,12.0
+flat_repeated_y,0.0,2.0
+flat_repeated_y,1.0,2.0
+flat_repeated_y,2.0,2.0
+flat_repeated_y,3.0,2.0
+flat_repeated_y,4.0,2.0
+flat_repeated_y,5.0,2.0
+flat_repeated_y,6.0,2.0

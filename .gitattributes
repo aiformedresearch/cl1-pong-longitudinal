@@ -1,0 +1,5 @@
+# design.yaml is hashed byte for byte (config_sha256), so its line endings
+# must not change on checkout.
+cl1/design.yaml text eol=lf
+# bash fails on a CRLF script, as a Windows checkout would write it.
+*.sh text eol=lf

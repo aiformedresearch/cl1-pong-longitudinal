@@ -1,0 +1,31 @@
+[project]
+name = "cl1-pong-longitudinal"
+version = "1.0.0"
+description = "Analysis pipeline for the CL1 Pong dataset (Cortical Labs)"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = { text = "MIT" }
+authors = [
+    { name = "Francesco Folchi Vici d'Arcevia" },
+    { name = "Alessandro Frullo" },
+    { name = "Stefano Diciotti" },
+]
+dependencies = [
+    "numpy==2.5.2",
+    "pandas==3.0.5",
+    "scipy==1.18.0",
+    "pyarrow==25.0.1",
+    "matplotlib==3.11.1",
+    "pillow==13.0.0",
+    "PyYAML==6.0.3",
+    "mrestimator==0.2.0",
+    "h5py==3.16.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1"]
+
+# Metadata and environment only (requirements.txt holds the pinned
+# versions this file mirrors); not a build or install target. The
+# pipeline has no entry points: every stage is run directly, e.g.
+# `python cl1/s01_extract.py`, as README.md describes.

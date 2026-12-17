@@ -1,0 +1,88 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Ruff
+.ruff_cache/
+
+# cl1-pong-longitudinal project-specific
+
+# Large binary data
+*.h5
+*.whl
+
+# Pipeline outputs
+cl1/output/
+
+# Per-machine .h5 root, never a path in a published file
+# (see cl1/paths.local.yaml.example)
+cl1/paths.local.yaml
+
+# Campaign files, deposited with the outputs in record 2 and copied here to
+# run the stages and the tests (README.md, Campaign files)
+cl1/design.yaml
+cl1/qc_resolution.yaml
+/session_registry.csv
+/device_run_history.csv
+/device_console_listing.csv

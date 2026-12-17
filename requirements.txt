@@ -1,0 +1,11 @@
+# Pinned dependencies for the cl1/ pipeline; mrestimator is imported by s04_neural.py.
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.0
+pyarrow==25.0.1
+matplotlib==3.11.1
+pillow==13.0.0
+PyYAML==6.0.3
+mrestimator==0.2.0
+h5py==3.16.0  # not imported by the code: pinned for cl-sdk, which reads the .h5 recordings (s01)
+pytest==9.1.1

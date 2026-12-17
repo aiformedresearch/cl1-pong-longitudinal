@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "cl1-pong-longitudinal: Analysis Pipeline for the CL1 Pong Dataset"
+type: software
+version: 1.0.0
+doi: 10.5281/zenodo.25187254
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/aiformedresearch/cl1-pong-longitudinal"
+authors:
+  - family-names: Folchi Vici d'Arcevia
+    given-names: Francesco
+    affiliation: 'Department of Electrical, Electronic and Information Engineering "Guglielmo Marconi", University of Bologna'
+    orcid: "https://orcid.org/0009-0001-5293-6287"
+  - family-names: Frullo
+    given-names: Alessandro
+    affiliation: 'Department of Electrical, Electronic and Information Engineering "Guglielmo Marconi", University of Bologna'
+    orcid: "https://orcid.org/0009-0000-5155-0086"
+  - family-names: Diciotti
+    given-names: Stefano
+    affiliation: 'Department of Electrical, Electronic and Information Engineering "Guglielmo Marconi", University of Bologna'
+    orcid: "https://orcid.org/0000-0001-8778-7819"
+keywords:
+  - neuroscience
+  - cultured neuronal networks
+  - Cortical Labs CL1
+  - closed-loop neural stimulation
+  - Pong
+  - electrophysiology
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25187254
+    description: "Zenodo archive of version 1.0.0"
+  - type: url
+    value: "https://github.com/aiformedresearch/cl1-pong-longitudinal"
+    description: "GitHub repository"
